@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <select id="colorsheet">
+        <optio value ="red">Red</option>
+        <option value="green">Green</option>
+        <option value="blue">Blue</option>
+        </select>
+        <p>slected color: <span id="selectedColor">none</span></p>
+    <script>
+        document.getElementById("colorsheet").addEventListener("change",function(){
+            const selectedValue=this.value;
+            document.getElementById("selectedColor").textContent=selectedValue;
+        }); 
+        documennt.getElementById("box").onmouseover=function(){
+            this.style.backgroundColor="yellow";
+        };
+        document.getElementById("box").onmouseout=function(){
+            this.style.backgroundColor="red";
+        };
+    
+</body>
+</html>
